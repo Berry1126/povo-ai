@@ -1,0 +1,12 @@
+[package]
+name = "povo-ai"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "CLI and local OpenAI-compatible / REST API server for Povo AI backed by povo-core."
+
+[dependencies]
+povo-core = { path = "../povo-core/crates/povo-core" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
